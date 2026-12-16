@@ -1,4 +1,4 @@
-# Language, Place, and Social Media: 
+# Language, Place, and Social Media: Geographic Dialect Alignment in New Zealand
 
 This is the GitHub repository for my PhD thesis Overleaf project. This repository is synced to the private Open Science Foundation (OSF) project: https://osf.io/r6j9z/
 
